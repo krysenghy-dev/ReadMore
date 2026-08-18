@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Read More - Book List</title>
+    <link href="vendor/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg rm-navbar sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="Home.html">
+                <img src="img/7001e00fd5b7f2745c5e91ff547f4763.jpg" alt="Read More logo"> Read
+                <span style="color: var(--gold);">More</span>
+            </a>
+
+            <div class="d-flex align-items-center order-lg-3 gap-1">
+                <button class="btn btn-cart position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel" aria-label="Cart">
+          🛒
+          <span class="badge rounded-pill bg-danger cart-count position-absolute top-0 start-100 translate-middle">0</span>
+        </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rmNav" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+            </div>
+
+            <div class="collapse navbar-collapse justify-content-end" id="rmNav">
+                <ul class="navbar-nav align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Books.html">Book List</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="rm-lang-btn d-inline-block text-center" href="Books-kh.html">ភាសាខ្មែរ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="rm-fade-in">
+
+        <!-- Header + filters -->
+        <section class="rm-hero container pb-3">
+            <h1>Explore Our Library</h1>
+            <p class="lead">Dive into our curated collection. Filter between our completely free catalog and premium library additions.</p>
+            <div class="btn-group flex-wrap" role="group">
+                <button class="btn-rm-outline active me-2 mb-2" data-filter="all">All Books</button>
+                <button class="btn-rm-outline me-2 mb-2" data-filter="free">Free Reads</button>
+                <button class="btn-rm-outline me-2 mb-2" data-filter="premium">Premium Purchases</button>
+            </div>
+        </section>
+
+        <hr class="container">
+
+        <!-- Book grid -->
+        <section class="rm-section container">
+            <div class="row g-4" id="bookGrid">
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="premium">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/d693d8c8227508b1cd48fffdd6049729.jpg" alt="Cover of Atomic Habits">
+                        </div>
+                        <span class="rm-badge rm-badge-premium">PREMIUM · $4.99</span>
+                        <h3>Atomic Habits</h3>
+                        <p class="rm-author mb-0">James Clear</p>
+                        <button class="btn btn-rm-primary w-100" onclick="addToCart('atomic-habits','Atomic Habits',4.99,'img/d693d8c8227508b1cd48fffdd6049729.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="free">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/crush-on-you-cover.svg" alt="Cover of Crush on You!">
+                        </div>
+                        <span class="rm-badge rm-badge-free">FREE</span>
+                        <h3>Crush on You!</h3>
+                        <p class="rm-author mb-0">K. Senghy</p>
+                        <button class="btn btn-rm-outline w-100" onclick="readBook('Crush on You!')">Read Now</button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="free">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/439a0dcb44d5bd132c7bb4d15b984be1.jpg" alt="Cover of Reading is Power">
+                        </div>
+                        <span class="rm-badge rm-badge-free">FREE</span>
+                        <h3>Reading is Power</h3>
+                        <p class="rm-author mb-0">Lam Lim</p>
+                        <button class="btn btn-rm-outline w-100" onclick="readBook('Reading is Power')">Read Now</button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="free">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/81FzMSO3XnL._SY342_.jpg" alt="Cover of Frankenstein">
+                        </div>
+                        <span class="rm-badge rm-badge-free">FREE</span>
+                        <h3>Frankenstein</h3>
+                        <p class="rm-author mb-0">Mary Shelley</p>
+                        <button class="btn btn-rm-outline w-100" onclick="readBook('Frankenstein')">Read Now</button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="premium">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/25744928.jpg" alt="Cover of Deep Work">
+                        </div>
+                        <span class="rm-badge rm-badge-premium">PREMIUM · $5.99</span>
+                        <h3>Deep Work</h3>
+                        <p class="rm-author mb-0">Cal Newport</p>
+                        <button class="btn btn-rm-primary w-100" onclick="addToCart('deep-work','Deep Work',5.99,'img/25744928.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="free">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/9eec14e3eaeffdc750ff7555ebb714f4.jpg" alt="Cover of The Power of Positive Thinking">
+                        </div>
+                        <span class="rm-badge rm-badge-free">FREE</span>
+                        <h3>The Power of Positive Thinking</h3>
+                        <p class="rm-author mb-0">Norman Vincent Peale</p>
+                        <button class="btn btn-rm-outline w-100" onclick="readBook('The Power of Positive Thinking')">Read Now</button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="premium">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/6cc8547036f3a33950d1ca0a6d980277.jpg" alt="Cover of Dune">
+                        </div>
+                        <span class="rm-badge rm-badge-premium">PREMIUM · $5.99</span>
+                        <h3>Dune</h3>
+                        <p class="rm-author mb-0">Frank Herbert</p>
+                        <button class="btn btn-rm-primary w-100" onclick="addToCart('dune','Dune',5.99,'img/6cc8547036f3a33950d1ca0a6d980277.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3" data-category="premium">
+                    <div class="rm-book-card p-3 text-center">
+                        <div class="rm-cover-wrap">
+                            <img src="img/fdf4538a04bacaad6eeee3183f236322.jpg" alt="Cover of Project Hail Mary">
+                        </div>
+                        <span class="rm-badge rm-badge-premium">PREMIUM · $8.50</span>
+                        <h3>Project Hail Mary</h3>
+                        <p class="rm-author mb-0">Andy Weir</p>
+                        <button class="btn btn-rm-primary w-100" onclick="addToCart('hail-mary','Project Hail Mary',8.50,'img/fdf4538a04bacaad6eeee3183f236322.jpg')">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <hr class="container">
+
+    <!-- Footer -->
+    <footer class="rm-footer">
+        <p class="mb-0">© 2026 Read More. Built for book lovers everywhere.</p>
+    </footer>
+
+    <!-- Cart panel -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel" aria-labelledby="cartPanelLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartPanelLabel">Your Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="cartItems" class="flex-grow-1"></div>
+            <hr>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-semibold">Total</span>
+                <span class="fw-semibold fs-5" id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-rm-primary w-100" onclick="placeOrder()">Place Order</button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+        <div id="rmToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto" style="font-family: 'Playfair Display', serif;">Read More</strong>
+            </div>
+            <div class="toast-body" id="rmToastBody"></div>
+        </div>
+    </div>
+
+    <script src="vendor/js/bootstrap.bundle.min.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/books.js"></script>
+</body>
+
+</html>

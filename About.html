@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Read More - About</title>
+    <link href="vendor/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg rm-navbar sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="Home.html">
+                <img src="img/7001e00fd5b7f2745c5e91ff547f4763.jpg" alt="Read More logo"> Read
+                <span style="color: var(--gold);">More</span>
+            </a>
+
+            <div class="d-flex align-items-center order-lg-3 gap-1">
+                <button class="btn btn-cart position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel" aria-label="Cart">
+          🛒
+          <span class="badge rounded-pill bg-danger cart-count position-absolute top-0 start-100 translate-middle">0</span>
+        </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rmNav" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+            </div>
+
+            <div class="collapse navbar-collapse justify-content-end" id="rmNav">
+                <ul class="navbar-nav align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Books.html">Book List</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="rm-lang-btn d-inline-block text-center" href="About-kh.html">ភាសាខ្មែរ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="rm-fade-in">
+
+        <section class="rm-hero container pb-3">
+            <h1>Our Mission</h1>
+            <p class="lead">We believe that literature should be easily accessible to everyone, anywhere. "Read more" was built to break down the barriers of reading by gathering incredible text treasures all under one roof.</p>
+        </section>
+
+        <hr class="container">
+
+        <section class="rm-section container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="rm-form-card h-100">
+                        <h2 class="h4">Accessible Literature (Free Books)</h2>
+                        <p class="mb-0">Knowledge and classic literature should belong to everyone. We host a massive index of open-source and public domain classic novels completely free of charge. No hidden subscriptions, no payment walls—just pure uninterrupted reading
+                            to encourage lifelong reading habits.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="rm-form-card h-100">
+                        <h2 class="h4">Premium Curations (Purchased Books)</h2>
+                        <p class="mb-0">To support contemporary independent authors and publishing houses, we offer a marketplace for modern premium releases. When you buy a book on our platform, a direct portion goes directly into the hands of the writers who create
+                            the stories you love.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <hr class="container">
+
+    <!-- Footer -->
+    <footer class="rm-footer">
+        <p class="mb-0">© 2026 Read More. Built for book lovers everywhere.</p>
+    </footer>
+
+    <!-- Cart panel -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel" aria-labelledby="cartPanelLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartPanelLabel">Your Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="cartItems" class="flex-grow-1"></div>
+            <hr>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-semibold">Total</span>
+                <span class="fw-semibold fs-5" id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-rm-primary w-100" onclick="placeOrder()">Place Order</button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+        <div id="rmToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto" style="font-family: 'Playfair Display', serif;">Read More</strong>
+            </div>
+            <div class="toast-body" id="rmToastBody"></div>
+        </div>
+    </div>
+
+    <script src="vendor/js/bootstrap.bundle.min.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>
