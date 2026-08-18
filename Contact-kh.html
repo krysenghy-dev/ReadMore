@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="km">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Read More - ទំនាក់ទំនង</title>
+    <link href="vendor/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg rm-navbar sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="Home-kh.html">
+                <img src="img/7001e00fd5b7f2745c5e91ff547f4763.jpg" alt="Read More logo"> Read
+                <span style="color: var(--gold);">More</span>
+            </a>
+
+            <div class="d-flex align-items-center order-lg-3 gap-1">
+                <button class="btn btn-cart position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel" aria-label="កន្ត្រក">
+          🛒
+          <span class="badge rounded-pill bg-danger cart-count position-absolute top-0 start-100 translate-middle">0</span>
+        </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#rmNav" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+            </div>
+
+            <div class="collapse navbar-collapse justify-content-end" id="rmNav">
+                <ul class="navbar-nav align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="Home-kh.html">ទំព័រដើម</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Books-kh.html">បញ្ជីសៀវភៅ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About-kh.html">អំពីយើង</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Contact-kh.html">ទំនាក់ទំនង</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="rm-lang-btn d-inline-block text-center" href="Contact.html">English</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="rm-fade-in">
+
+        <section class="rm-hero container pb-3">
+            <h1>ទាក់ទងមកយើង</h1>
+        </section>
+
+        <section class="container" style="max-width: 560px;">
+
+            <div id="contactSuccess" class="alert alert-success rm-fade-in d-none" role="alert">
+                <strong>បានផ្ញើសារ!</strong> សូមអរគុណដែលបានទាក់ទង — យើងនឹងឆ្លើយតបទៅអ្នកឆាប់ៗនេះ។
+            </div>
+
+            <form id="contactForm" class="rm-form-card needs-validation" novalidate>
+                <div class="mb-3">
+                    <label class="form-label" for="name">ឈ្មោះរបស់អ្នក</label>
+                    <input type="text" class="form-control" id="name" required>
+                    <div class="invalid-feedback">សូមបញ្ចូលឈ្មោះរបស់អ្នក។</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="email">អាសយដ្ឋានអ៊ីមែល</label>
+                    <input type="email" class="form-control" id="email" required>
+                    <div class="invalid-feedback">សូមបញ្ចូលអ៊ីមែលដែលត្រឹមត្រូវ។</div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="message">សាររបស់អ្នក</label>
+                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                    <div class="invalid-feedback">សូមបញ្ចូលសារ។</div>
+                </div>
+                <button type="submit" class="btn btn-rm-primary w-100">ផ្ញើសារ</button>
+            </form>
+        </section>
+
+        <hr class="container mt-5">
+
+        <section class="container" style="max-width: 720px;">
+            <h2 class="text-center mb-4">ទំនាក់ទំនងជាមួយពួកយើង</h2>
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-6">
+                    <div class="rm-social-card text-center h-100">
+                        <div class="rm-social-icon"><i class="fa-brands fa-facebook"></i></div>
+                        <h3 class="h5 mb-2">ទំព័រ Facebook</h3>
+                        <p class="text-muted mb-3">តាមដានយើងសម្រាប់សៀវភៅថ្មីៗ ការផ្សព្វផ្សាយ និងព័ត៌មានថ្មីៗ។</p>
+                        <!-- TODO: replace with your real Facebook Page URL -->
+                        <a href="https://web.facebook.com/profile.php?id=61567740136018" target="_blank" rel="noopener" class="btn btn-rm-primary">
+              ចូលទៅកាន់ទំព័រ Facebook
+            </a>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="rm-social-card text-center h-100">
+                        <div class="rm-social-icon"><i class="fa-brands fa-telegram"></i></div>
+                        <h3 class="h5 mb-2">Telegram</h3>
+                        <p class="text-muted mb-3">ស្កេន QR code ដើម្បីជជែកជាមួយពួកយើងលើ Telegram។</p>
+                        <!-- TODO: replace 'yourusername' with your real Telegram username/link below -->
+                        <img src="./img/telegram_QR.jpg" alt="Telegram QR code" class="rm-qr-img" width="160" height="160">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="container mt-5">
+
+        <section class="container" style="max-width: 720px;">
+            <h2 class="text-center mb-4">សំណួរដែលសួរញឹកញាប់</h2>
+            <div class="accordion" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0">
+              តើខ្ញុំអាចអានសៀវភៅឥតគិតថ្លៃដោយរបៀបណា?
+            </button>
+                    </h2>
+                    <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">ភ្លាមៗ! ចុចលើសៀវភៅណាដែលមានផ្លាកពណ៌បៃតង 'ឥតគិតថ្លៃ' ហើយអ្នកអាចចាប់ផ្តើមអាននៅក្នុងកម្មវិធីរុករកបណ្ដាញ (Browser) របស់អ្នកបានភ្លាមៗ។</div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+              តើអ្នកទទួលយកការទូទាត់បែបណាខ្លះសម្រាប់សៀវភៅបង់ប្រាក់?
+            </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">យើងទទួលយកការទូទាត់ដោយសុវត្ថិភាពតាមរយៈកាតឥណទាន កាតឥណពន្ធ ក៏ដូចជាកាបូបឌីជីថលដូចជា PayPal ជាដើម។</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="container mt-5">
+
+        <section class="container text-center py-4">
+            <h3>តើអ្នកជាអ្នកនិពន្ធឯករាជ្យមែនទេ?</h3>
+            <p class="lead">យើងចូលចិត្តលើកកម្ពស់ទេពកោសល្យថ្មីៗ។ ផ្ញើស្នាដៃរបស់អ្នកមកយើងដោយផ្ទាល់ ដើម្បីមានឱកាសដាក់បង្ហាញនៅក្នុងកាតាឡុករបស់យើង!</p>
+        </section>
+
+    </div>
+
+    <hr class="container">
+
+    <!-- Footer -->
+    <footer class="rm-footer">
+        <p class="mb-0">© ២០២៦ Read More។ សាងសង់ឡើងសម្រាប់អ្នកស្រឡាញ់ការអាន។</p>
+    </footer>
+
+    <!-- Cart panel -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel" aria-labelledby="cartPanelLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartPanelLabel">កន្ត្រករបស់អ្នក</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="បិទ"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <div id="cartItems" class="flex-grow-1"></div>
+            <hr>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-semibold">សរុប</span>
+                <span class="fw-semibold fs-5" id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-rm-primary w-100" onclick="placeOrder()">កម្មង់ទិញ</button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080">
+        <div id="rmToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto" style="font-family: 'Playfair Display', serif;">Read More</strong>
+            </div>
+            <div class="toast-body" id="rmToastBody"></div>
+        </div>
+    </div>
+
+    <script src="vendor/js/bootstrap.bundle.min.js"></script>
+    <script src="js/cart.js"></script>
+    <script>
+        const contactForm = document.getElementById("contactForm");
+        const successBox = document.getElementById("contactSuccess");
+
+        contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+
+            if (!contactForm.checkValidity()) {
+                contactForm.classList.add("was-validated");
+                successBox.classList.add("d-none");
+                return;
+            }
+
+            contactForm.classList.remove("was-validated");
+            successBox.classList.remove("d-none");
+            contactForm.reset();
+        });
+    </script>
+</body>
+
+</html>
